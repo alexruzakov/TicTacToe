@@ -64,15 +64,15 @@ public class ConsoleUI
         return new Move(row, col);
     }
 
-    public static Move makeFinalMove(Scanner scanner)
+    public static Move makeFinalMove(Scanner scanner, Board board)
     {
         System.out.print("\nSelect a field in the form of row and column coordinates separated by a space (numbering starts at zero): ");
 
         Move move = makeMove(scanner);
 
-        while (move.row() > 2 || move.row() < 0 || move.col() > 2 || move.col() < 0)
+        while (!board.fieldAvailable(move.row(), move.col()))
         {
-            System.out.print("One or both coordinates are outside the range from 0 to 2. Try again: ");
+            System.out.print("One or both coordinates are outside the range from 0 to 2. Or this field is already taken. Try again: ");
 
             move = makeMove(scanner);
         }

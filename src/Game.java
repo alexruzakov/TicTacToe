@@ -6,16 +6,23 @@ public class Game
     {
         GameMode gameMode = ConsoleUI.choosePlayingMode(scanner);
 
+        Board board = new Board();
+
         PlayingStrategy player1;
         PlayingStrategy player2;
 
         switch (gameMode)
         {
             case FRIEND -> {
-                player1 = new HumanStrategy();
-                player2 = new HumanStrategy();
+                player1 = new HumanStrategy(1);
+                player2 = new HumanStrategy(2);
 
-                player1.chooseMove(scanner);
+                Move move1, move2;
+
+                player1.chooseMove(scanner, board);
+            }
+            case BOT -> {
+
             }
         }
     }

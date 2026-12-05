@@ -2,8 +2,16 @@ import java.util.Scanner;
 
 public class HumanStrategy implements PlayingStrategy
 {
-    public Move chooseMove(Scanner scanner)
+    int symbol; // 1 for an X, 2 for an O
+
+    public HumanStrategy(int symbol)
     {
-        return ConsoleUI.makeFinalMove(scanner);
+        this.symbol = symbol;
+    }
+
+    @Override
+    public Move chooseMove(Scanner scanner, Board board)
+    {
+        return ConsoleUI.makeFinalMove(scanner, board);
     }
 }
