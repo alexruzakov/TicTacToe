@@ -79,4 +79,34 @@ public class ConsoleUI
 
         return move;
     }
+
+    public static void announcementByTheFirstPlayer1()
+    {
+        System.out.println("Starting a game begins with Player 1's move");
+    }
+
+    public static void announcementByTheFirstPlayer2()
+    {
+        System.out.println("Starting a game begins with Player 2's move");
+    }
+
+    public static void printTheGameBoard(Board board)
+    {
+        System.out.println("Current board: " + board);
+    }
+
+    public static void player1WinsMessage()
+    {
+        System.out.println("PLAYER 1 WINS! CONGRATULATIONS!!!");
+    }
+
+    public static void player2WinsMessage()
+    {
+        System.out.println("PLAYER 2 WINS! CONGRATULATIONS!!!");
+    }
+
+    public static void drawMessage()
+    {
+        System.out.println("DRAW!");
+    }
 }
