@@ -4,7 +4,7 @@ public class Main
 {
     static void main()
     {
-        System.out.println("** Welcome to Tic-Tac-Toe Game! **\n");
+        System.out.println("** WELCOME TO TIC-TAC-TOE GAME! **\n");
 
         Scanner scanner = new Scanner(System.in);
 

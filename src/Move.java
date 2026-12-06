@@ -1,2 +1,1 @@
-public record Move(int row, int col) {
-}
+public record Move(int row, int col) {}
