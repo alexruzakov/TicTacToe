@@ -19,6 +19,8 @@ public class ConsoleUI
 
         scanner.nextLine();
 
+        System.out.println();
+
         if (input.equalsIgnoreCase("h"))
             return GameMode.FRIEND;
 
@@ -66,7 +68,7 @@ public class ConsoleUI
 
     public static Move makeFinalMove(Board board, Scanner scanner)
     {
-        System.out.print("\nSelect a field in the form of row and column coordinates separated by a space (numbering starts at zero): ");
+        System.out.print("Select a field in the form of row and column coordinates separated by a space (numbering starts at zero): ");
 
         Move move = makeMove(scanner);
 
@@ -82,31 +84,31 @@ public class ConsoleUI
 
     public static void announcementByTheFirstPlayer1()
     {
-        System.out.println("Starting a game begins with Player 1's move");
+        System.out.println("Randomly starting a game begins with Player 1's move");
     }
 
     public static void announcementByTheFirstPlayer2()
     {
-        System.out.println("Starting a game begins with Player 2's move");
+        System.out.println("Randomly starting a game begins with Player 2's move");
     }
 
     public static void printTheGameBoard(Board board)
     {
-        System.out.println("Current board: " + board);
+        System.out.println("\nCurrent board:\n" + board);
     }
 
     public static void player1WinsMessage()
     {
-        System.out.println("PLAYER 1 WINS! CONGRATULATIONS!!!");
+        System.out.println("\nPLAYER 1 WINS! CONGRATULATIONS!!!");
     }
 
     public static void player2WinsMessage()
     {
-        System.out.println("PLAYER 2 WINS! CONGRATULATIONS!!!");
+        System.out.println("\nPLAYER 2 WINS! CONGRATULATIONS!!!");
     }
 
     public static void drawMessage()
     {
-        System.out.println("DRAW!");
+        System.out.println("\nDRAW!");
     }
 }

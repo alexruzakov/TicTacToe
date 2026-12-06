@@ -59,6 +59,8 @@ public class Game
             board.addSymbol(move2, player2.symbol());
         }
 
+        ConsoleUI.printTheGameBoard(board);
+
         switch (board.winner())
         {
             case -1 -> ConsoleUI.drawMessage();
@@ -98,6 +100,8 @@ public class Game
             move1 = player1.strategy().chooseMove(board, scanner);
             board.addSymbol(move1, player1.symbol());
         }
+
+        ConsoleUI.printTheGameBoard(board);
 
         switch (board.winner())
         {
